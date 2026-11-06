@@ -12,3 +12,4 @@
 - [README](https://github.com/LargoLujan/agent-studio#readme)
 - [Docs (Spanish)](https://github.com/LargoLujan/agent-studio/blob/main/docs/README.md)
 - [Releases](https://github.com/LargoLujan/agent-studio/releases)
+- [Roadmap board](https://github.com/users/LargoLujan/projects/4)

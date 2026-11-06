@@ -81,3 +81,7 @@ installer yet, Spanish-only interface, a blocked agent's question cannot be answ
 stored but not yet applied, two approvals bypass the central approval gate, a human "decide myself" debate resolution is
 not replayed after a restart, the usage report has no filters, and the Low integrity sandbox does not block reads or
 network access.
+
+## Roadmap board
+
+The open work is tracked as issues on the public [Agent Studio roadmap](https://github.com/users/LargoLujan/projects/4) board, grouped by status: Backlog, Planned, In progress and Done. No dates are promised.
